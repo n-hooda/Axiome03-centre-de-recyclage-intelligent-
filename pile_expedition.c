@@ -7,7 +7,7 @@
 #define tolerance 0.001
 
 
-colis_dechet *sommetcamion;
+colis_dechet *sommetcamion=NULL;
 int prochainidcolis=1;
 
 expedition *liste_historique_expedition = NULL;

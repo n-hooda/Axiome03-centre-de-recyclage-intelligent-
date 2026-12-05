@@ -130,7 +130,7 @@ void afficherApports(Apport *A)
     printf("-----------------------------------------------------------------\n");
     while (courant != NULL)
     {
-        printf("%-6d | %-7d | %-12.2f | %-10s | %s\n",
+        printf("%-6d | %-7d | %-12.2f | %-10s | %s",
                courant->id,
                courant->idtype,
                courant->quantitekg,
