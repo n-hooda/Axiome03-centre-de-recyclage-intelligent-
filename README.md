@@ -26,15 +26,15 @@ Traçabilité (journal) et statistiques suivent l'ensemble du parcours.
 ### Modules obligatoires
 
 | Module | Rôle | Structure de données | Fichiers |
-| 1**Types de déchets** | Ajouter, modifier, afficher, archiver ou supprimer un type (code, nom, danger, capacité, prix de valorisation, durée de recyclage). Alertes de capacité à 80 %. | Liste chaînée | `types_dechets.c/.h`, `types.txt` |
+| **Types de déchets** | Ajouter, modifier, afficher, archiver ou supprimer un type (code, nom, danger, capacité, prix de valorisation, durée de recyclage). Alertes de capacité à 80 %. | Liste chaînée | `types_dechets.c/.h`, `types.txt` |
 
-| 2**Apports** | Enregistrer une livraison de déchets (par identifiant ou par code), contrôler la capacité du type, mettre à jour le stock. | Liste chaînée | `gestion_apports.c/.h`, `apports.txt` |
+| **Apports** | Enregistrer une livraison de déchets (par identifiant ou par code), contrôler la capacité du type, mettre à jour le stock. | Liste chaînée | `gestion_apports.c/.h`, `apports.txt` |
 
-| 3**Tri** | Séparer la partie valable de la partie rejetée d'un apport. La partie valable devient un lot dont la priorité dépend du type (déchet dangereux = urgent). Historique des tris. | Liste chaînée (fiches de tri) | `tri.c/.h`, `historique_tri.txt` |
+| **Tri** | Séparer la partie valable de la partie rejetée d'un apport. La partie valable devient un lot dont la priorité dépend du type (déchet dangereux = urgent). Historique des tris. | Liste chaînée (fiches de tri) | `tri.c/.h`, `historique_tri.txt` |
 
-| 4**File des lots** | Lots en attente de traitement, **deux niveaux de priorité** : le lot urgent passe toujours avant le lot normal ; à priorité égale, premier arrivé, premier traité. | Tableau de 2 files (tête et queue) + liste chaînée des lots traités | `file_lots.c/.h` |
+| **File des lots** | Lots en attente de traitement, **deux niveaux de priorité** : le lot urgent passe toujours avant le lot normal ; à priorité égale, premier arrivé, premier traité. | Tableau de 2 files (tête et queue) + liste chaînée des lots traités | `file_lots.c/.h` |
 
-| 5**Statistiques** | Pourcentages de déchets recyclés, rejetés, triés, dangereux, par matière. Rapport écrit dans `stat.txt`. | Tableau de structures | `statistiques.c/.h`, `stat.txt` |
+| **Statistiques** | Pourcentages de déchets recyclés, rejetés, triés, dangereux, par matière. Rapport écrit dans `stat.txt`. | Tableau de structures | `statistiques.c/.h`, `stat.txt` |
 
 ### Modules complémentaires
 
